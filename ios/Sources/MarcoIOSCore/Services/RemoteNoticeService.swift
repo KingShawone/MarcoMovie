@@ -325,8 +325,8 @@ public final class RemoteNoticeService: @unchecked Sendable {
     public static let maxDismissedIds = 64
     public static let foregroundRecheckInterval: TimeInterval = 300
 
-    public static let primaryManifestUrl = "https://marcotv.wlj9919.top/movie/updates/notice.json"
-    public static let fallbackManifestUrl = "https://raw.githubusercontent.com/Pilipala9919/mtv/main/movie/updates/notice.json"
+    public static let primaryManifestUrl = "" // Fork patch: remote notice endpoint removed
+    public static let fallbackManifestUrl = "" // Fork patch: remote notice endpoint removed
     public static let defaultOfficialUrl = "https://marcotv.wlj9919.top/movie/"
 
     public static let actionUpdate = "update"
