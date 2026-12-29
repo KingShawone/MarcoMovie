@@ -33,9 +33,9 @@ public final class RemoteNoticePolicy {
     public static final long FOREGROUND_RECHECK_INTERVAL_MS = 5L * 60L * 1000L;
 
     public static final String PRIMARY_MANIFEST_URL =
-            "https://marcotv.wlj9919.top/movie/updates/notice.json";
+            "";
     public static final String FALLBACK_MANIFEST_URL =
-            "https://raw.githubusercontent.com/Pilipala9919/mtv/main/movie/updates/notice.json";
+            "";
     public static final String DEFAULT_OFFICIAL_URL = "https://marcotv.wlj9919.top/movie/";
 
     public static final String ACTION_UPDATE = "update";
