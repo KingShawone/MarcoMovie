@@ -627,7 +627,7 @@ jobs:
     if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'ios'
     name: Build iOS 14.0+ Native Compat (.ipa unsigned, Xcode 16 / iOS 14.0+ Universal)
     needs: [verify-and-checks]
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       MARCOMOVIE_IOS_MIN_TARGET: "14.0"
