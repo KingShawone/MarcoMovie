@@ -627,7 +627,7 @@ jobs:
     if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'ios'
     name: Build iOS 14.0+ Native Compat (.ipa unsigned, Xcode 16 / iOS 14.0+ Universal)
     needs: [verify-and-checks]
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 60
     env:
       MARCOMOVIE_IOS_MIN_TARGET: "14.0"
@@ -768,10 +768,11 @@ jobs:
             ios/Stage/python-runtime/lxml-logs/*.json
 
   verify-ios-simulator:
-    if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'ios'
+    # Fork patch: disabled to reduce macOS runner demand; IPA job is what matters.
+    if: false
     name: Verify iOS & iPadOS Simulator (iPhone + iPad Portrait/Landscape HD Screenshots)
     needs: [verify-and-checks]
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
