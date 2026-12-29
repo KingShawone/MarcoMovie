@@ -301,9 +301,9 @@ class RemoteNoticeService {
   static const Duration foregroundRecheckInterval = Duration(minutes: 5);
 
   static const String primaryManifestUrl =
-      'https://marcotv.wlj9919.top/movie/updates/notice.json';
+      '';
   static const String fallbackManifestUrl =
-      'https://raw.githubusercontent.com/Pilipala9919/mtv/main/movie/updates/notice.json';
+      '';
   static const String defaultOfficialUrl = 'https://marcotv.wlj9919.top/movie/';
 
   static const String actionUpdate = 'update';
