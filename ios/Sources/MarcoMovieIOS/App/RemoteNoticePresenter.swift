@@ -61,6 +61,12 @@ public final class RemoteNoticeCoordinator {
     }
 
     public func onForeground(windowScene: UIWindowScene?) {
+        // Fork patch (GPL-3.0, attribution retained): remote blocking notices /
+        // force-upgrade gates are disabled so the upstream author cannot remotely
+        // disable this build. Clear any previously cached blocking notice.
+        defaults.removeObject(forKey: Self.cachedBlockingKey)
+        activeBlockingNotice = nil
+        return
         #if DEBUG || targetEnvironment(simulator)
         if SimulatorVerificationHook.isVerifyModeEnabled
             || ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
