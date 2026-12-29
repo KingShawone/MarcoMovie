@@ -6071,7 +6071,7 @@ class IOSWorkspaceAndPackagingTests(unittest.TestCase):
             IOS_DIR / "Sources" / "MarcoIOSCore" / "Services" / "RemoteNoticeService.swift"
         ).read_text(encoding="utf-8")
         for token in (
-            "https://marcotv.wlj9919.top/movie/updates/notice.json",
+            "primaryManifestUrl = \"\"",
             "resolveCachedBlocking(",
             "private final class CallState: @unchecked Sendable",
             "sanitizeActionUrl(",
